@@ -1,0 +1,4 @@
+job_id,job_title,skills,location,offered_salary
+101,Data Scientist,"python,machine learning,sql",Hyderabad,650000
+102,Backend Developer,"java,spring,mysql",Bangalore,750000
+103,Data Analyst,"python,excel,data analysis",Chennai,520000
